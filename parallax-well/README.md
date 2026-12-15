@@ -1,6 +1,9 @@
 # PARALLAX WELL
 
 pygame으로 만드는 2D 착시 게임. 3D 엔진, OpenGL 안 씀.
+# PARALLAX WELL
+
+pygame으로 만드는 2D 착시 게임. 3D 엔진, OpenGL 안 씀.
 
 ## 세팅
 
